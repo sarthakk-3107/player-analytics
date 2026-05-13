@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+data/events.parquet
+data/*.csv
+.env
+.venv/
+venv/
+.ipynb_checkpoints/
+eval_results.json
+.DS_Store
+.vscode/
+.idea/
